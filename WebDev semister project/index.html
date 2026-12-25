@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AccessRide | Accessible Transport</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">♿ AccessRide</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#booking">Book Ride</a>
+            <a href="#tracking">My Bookings</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <span class="tag">TRAVEL WITHOUT LIMITS</span>
+
+            <h1>Mobility Made Easy.<br>
+                Freedom Made Possible.</h1>
+
+            <p>
+                Reliable and accessible transportation
+                designed for everyone. Travel safely,
+                comfortably and independently.
+            </p>
+
+            <a href="#booking" class="primary-btn">
+                Book Your Ride →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-card">
+                <div class="wheel-icon">♿</div>
+                <h3>Travel with Confidence</h3>
+                <p>Accessible transport for everyone.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+
+        <div class="section-heading">
+            <span>WHAT WE OFFER</span>
+            <h2>Our Transport Services</h2>
+            <p>Support and transportation that meets your needs.</p>
+        </div>
+
+        <div class="service-container">
+
+            <div class="service-box">
+                <div class="service-icon">♿</div>
+                <h3>Wheelchair Transport</h3>
+                <p>
+                    Comfortable transportation with
+                    wheelchair accessibility.
+                </p>
+            </div>
+
+            <div class="service-box">
+                <div class="service-icon">🤝</div>
+                <h3>Personal Assistance</h3>
+                <p>
+                    Extra travel support for passengers
+                    who need personal assistance.
+                </p>
+            </div>
+
+            <div class="service-box">
+                <div class="service-icon">👴</div>
+                <h3>Senior Citizen Travel</h3>
+                <p>
+                    Safe and convenient transport
+                    for elderly passengers.
+                </p>
+            </div>
+
+            <div class="service-box">
+                <div class="service-icon">📍</div>
+                <h3>Booking Management</h3>
+                <p>
+                    Easily view and manage your
+                    transportation requests.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section">
+
+        <div class="section-heading">
+            <span>RESERVE YOUR JOURNEY</span>
+            <h2>Book Accessible Transport</h2>
+            <p>Fill in the details to submit your ride request.</p>
+        </div>
+
+        <div class="booking-card">
+
+            <form id="bookingForm">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName"
+                            placeholder="Your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone"
+                            placeholder="Your phone number"
+                            required>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="pickup">Pickup Location *</label>
+                        <input type="text" id="pickup"
+                            placeholder="Enter pickup location"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="destination">Destination *</label>
+                        <input type="text" id="destination"
+                            placeholder="Enter destination"
+                            required>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="travelDate">Travel Date *</label>
+                        <input type="date" id="travelDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="travelTime">Travel Time *</label>
+                        <input type="time" id="travelTime" required>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="assistance">Required Assistance *</label>
+
+                    <select id="assistance" required>
+                        <option value="">Choose assistance</option>
+                        <option>Wheelchair Accessible Vehicle</option>
+                        <option>Walking Assistance</option>
+                        <option>Visual Assistance</option>
+                        <option>Hearing Assistance</option>
+                        <option>Senior Citizen Assistance</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="requirements">
+                        Additional Requirements
+                    </label>
+
+                    <textarea id="requirements"
+                        placeholder="Tell us about your requirements..."
+                        rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Submit Ride Request →
+                </button>
+
+                <p id="formMessage" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Tracking Section -->
+    <section id="tracking" class="tracking-section">
+
+        <div class="section-heading">
+            <span>YOUR JOURNEYS</span>
+            <h2>Manage Your Bookings</h2>
+            <p>View your ride requests and their current status.</p>
+        </div>
+
+        <div class="booking-list" id="bookingList">
+
+            <div class="empty-state">
+                <div>🚘</div>
+                <h3>No Bookings Yet</h3>
+                <p>Your ride requests will appear here.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+
+        <div class="about-content">
+            <span>ABOUT ACCESSRIDE</span>
+
+            <h2>Everyone Deserves<br>Accessible Travel</h2>
+
+            <p>
+                AccessRide is designed to make transportation
+                easier for people with disabilities, senior
+                citizens and individuals with mobility challenges.
+                Our goal is to provide a simple way to request
+                accessible transportation assistance.
+            </p>
+
+            <a href="#booking" class="primary-btn">
+                Get Started
+            </a>
+        </div>
+
+        <div class="about-symbol">
+            <div>♿</div>
+            <h3>Accessibility for All</h3>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+
+        <div class="section-heading">
+            <span>NEED ASSISTANCE?</span>
+            <h2>Contact & Support</h2>
+            <p>We are here to make your journey easier.</p>
+        </div>
+
+        <div class="contact-box">
+            <h3>How can we help?</h3>
+
+            <p>
+                For booking assistance, please use the
+                Book Ride section. To check your requests,
+                visit the My Bookings section.
+            </p>
+
+            <a href="#booking" class="primary-btn">
+                Request Assistance
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>♿ AccessRide</h2>
+
+        <p>Accessible Transportation for Everyone.</p>
+
+        <p class="copyright">
+            © 2026 AccessRide. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
