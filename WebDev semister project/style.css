@@ -1,5 +1,4 @@
 
-/* GENERAL STYLING */
 
 * {
     margin: 0;
@@ -22,7 +21,6 @@ section {
     scroll-margin-top: 85px;
 }
 
-/* HEADER */
 
 header {
     background: #ffffff;
@@ -59,7 +57,6 @@ nav a:hover {
     color: #1687c9;
 }
 
-/* HERO SECTION */
 
 .hero {
     min-height: 520px;
@@ -208,7 +205,6 @@ nav a:hover {
     font-size: 14px;
 }
 
-/* BOOKING SECTION */
 
 .booking-section {
     padding: 85px 7%;
@@ -366,7 +362,6 @@ nav a:hover {
     color: #c0392b;
 }
 
-/* ABOUT SECTION */
 
 .about-section {
     background: #123c69;
@@ -414,7 +409,6 @@ nav a:hover {
     font-size: 90px;
 }
 
-/* CONTACT */
 
 .contact-section {
     padding: 85px 7%;
@@ -440,8 +434,6 @@ nav a:hover {
     margin-bottom: 25px;
 }
 
-/* FOOTER */
-
 footer {
     background: #092b4b;
     color: white;
@@ -461,8 +453,6 @@ footer p {
     margin-top: 20px;
     font-size: 13px;
 }
-
-/* RESPONSIVE DESIGN */
 
 @media (max-width: 900px) {
 

@@ -1,7 +1,5 @@
 
-// ======================================
-// ACCESSRIDE JAVASCRIPT
-// ======================================
+
 
 const bookingForm = document.getElementById("bookingForm");
 
@@ -11,10 +9,6 @@ const formMessage = document.getElementById("formMessage");
 
 const STORAGE_KEY = "accessride_bookings";
 
-
-// ======================================
-// GET BOOKINGS FROM LOCAL STORAGE
-// ======================================
 
 function getBookings() {
 
@@ -31,11 +25,6 @@ function getBookings() {
 
 }
 
-
-// ======================================
-// SAVE BOOKINGS
-// ======================================
-
 function saveBookings(bookings) {
 
     localStorage.setItem(
@@ -44,11 +33,6 @@ function saveBookings(bookings) {
     );
 
 }
-
-
-// ======================================
-// SET MINIMUM TRAVEL DATE
-// ======================================
 
 const travelDate = document.getElementById("travelDate");
 
@@ -71,11 +55,6 @@ function setMinimumDate() {
 }
 
 setMinimumDate();
-
-
-// ======================================
-// SUBMIT BOOKING FORM
-// ======================================
 
 bookingForm.addEventListener("submit", function(event) {
 
@@ -108,9 +87,6 @@ bookingForm.addEventListener("submit", function(event) {
 
     };
 
-
-    // Validate pickup and destination
-
     if (
         booking.pickup.toLowerCase() ===
         booking.destination.toLowerCase()
@@ -125,9 +101,6 @@ bookingForm.addEventListener("submit", function(event) {
 
     }
 
-
-    // Validate phone number
-
     if (!/^[0-9+\s()-]{7,20}$/.test(booking.phone)) {
 
         showMessage(
@@ -138,9 +111,6 @@ bookingForm.addEventListener("submit", function(event) {
         return;
 
     }
-
-
-    // Validate travel date and time
 
     const selectedDate = new Date(
         `${booking.date}T${booking.time}`
@@ -159,9 +129,6 @@ bookingForm.addEventListener("submit", function(event) {
         return;
 
     }
-
-
-    // Save booking
 
     try {
 
@@ -193,11 +160,6 @@ bookingForm.addEventListener("submit", function(event) {
 
 });
 
-
-// ======================================
-// DISPLAY MESSAGE
-// ======================================
-
 function showMessage(message, color) {
 
     formMessage.textContent = message;
@@ -205,11 +167,6 @@ function showMessage(message, color) {
     formMessage.style.color = color;
 
 }
-
-
-// ======================================
-// DISPLAY ALL BOOKINGS
-// ======================================
 
 function displayBookings() {
 
@@ -238,17 +195,11 @@ function displayBookings() {
 
         card.className = "booking-item";
 
-
-        // Create booking heading
-
         const heading = document.createElement("h3");
 
         heading.textContent = "Ride Request #" + booking.id;
 
         card.appendChild(heading);
-
-
-        // Booking details
 
         const details = [
 
@@ -282,9 +233,6 @@ function displayBookings() {
 
         });
 
-
-        // Booking status
-
         const status = document.createElement("span");
 
         status.className = "booking-status";
@@ -298,9 +246,6 @@ function displayBookings() {
         status.textContent = booking.status;
 
         card.appendChild(status);
-
-
-        // Cancel booking button
 
         if (booking.status !== "Cancelled") {
 
@@ -327,11 +272,6 @@ function displayBookings() {
     });
 
 }
-
-
-// ======================================
-// CANCEL BOOKING
-// ======================================
 
 function cancelBooking(id) {
 
@@ -375,10 +315,6 @@ function cancelBooking(id) {
 }
 
 
-// ======================================
-// NAVIGATION LINK HIGHLIGHT
-// ======================================
-
 const navigationLinks = document.querySelectorAll("nav a");
 
 navigationLinks.forEach(link => {
@@ -394,11 +330,6 @@ navigationLinks.forEach(link => {
     });
 
 });
-
-
-// ======================================
-// LOAD BOOKINGS WHEN PAGE OPENS
-// ======================================
 
 document.addEventListener("DOMContentLoaded", function() {
 
