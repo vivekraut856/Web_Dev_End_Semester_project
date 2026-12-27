@@ -110,7 +110,6 @@ nav a:hover {
     transform: translateY(-2px);
 }
 
-/* HERO IMAGE CARD */
 
 .hero-image {
     width: 370px;
@@ -146,8 +145,6 @@ nav a:hover {
     color: #718096;
 }
 
-/* SECTION HEADING */
-
 .section-heading {
     text-align: center;
     margin-bottom: 45px;
@@ -162,8 +159,6 @@ nav a:hover {
 .section-heading p {
     color: #718096;
 }
-
-/* SERVICES */
 
 .services {
     padding: 85px 7%;
